@@ -1,3 +1,5 @@
+![PNKX](https://raw.githubusercontent.com/PhyQxx/PhyQxx/main/github-banner.png)
+
 # Pei你看雪 · 裴浩宇
 
 独立开发者，专注 AI 产品、开发工具与前端数据可视化。
