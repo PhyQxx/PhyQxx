@@ -32,14 +32,9 @@
 | [biaofan-sop](https://github.com/PhyQxx/biaofan-sop) | 标帆 SOP 制定与管理平台 |
 | [wujie-im](https://github.com/PhyQxx/wujie-im) | 無界即时通讯系统 |
 | [pnkx](https://github.com/PhyQxx/pnkx) | PNKX 综合平台：博客管理、生活小工具、工具箱、新闻与聊天室（Spring Boot + Vue 3 + Nuxt） |
-| [ai-notes-tool](https://github.com/PhyQxx/ai-notes-tool) | AI 笔记工具：集成 AI 智能体的现代化 Web 笔记应用 |
-| [ai-bookkeeping](https://github.com/PhyQxx/ai-bookkeeping) | AI 智能记账系统（Spring Boot 3 + Spring AI） |
-| [ev-pet](https://github.com/PhyQxx/ev-pet) | EV Pet：AI 电子宠物系统 |
-| [she-well](https://github.com/PhyQxx/she-well) | SheWell 她好：女性健康管理平台 |
-| [always-here](https://github.com/PhyQxx/always-here) | Electron 桌面陪伴工具：桌面宠物、时钟、便签、秒表 |
 
 ## 在线产品
 
 - [可乐绘本馆](https://books.pnkx.top) · [灵境回响](https://rr.pnkx.top) · [简序](https://ultra-cv.pnkx.top) · [摸鱼小栈](https://moyu.pnkx.top) · [趣学星球](https://kl.pnkx.top)
-- [任务舱](https://task.pnkx.top) · [标帆 SOP](https://sop.pnkx.top) · [無界 IM](https://im.pnkx.top) · [AI 笔记](https://ainote.pnkx.top) · [AI 智能记账](https://bookkeeping.pnkx.top)
-- [EV Pet](https://pet.pnkx.top) · [SheWell](https://sw.pnkx.top) · [PNKX 综合平台](https://blog.pnkx.top)
+- [任务舱](https://task.pnkx.top) · [标帆 SOP](https://sop.pnkx.top) · [無界 IM](https://im.pnkx.top)
+- [PNKX 综合平台](https://blog.pnkx.top)
