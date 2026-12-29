@@ -10,10 +10,10 @@
 
 ## 正在做的产品
 
-- **[可乐绘本](https://books.pnkx.top)** — 3-6 岁儿童睡前绘本短视频（抖音「可乐绘本」）
+- **[可乐绘本](https://books.pnkx.top)** — 面向 3–6 岁儿童与家长的双语绘本馆：精读、睡前听书与单词练习
 - **[Aria · Companion Hub](https://github.com/PhyQxx/companion-hub)** — 可自托管的 AI 伙伴：文字/语音对话、长期记忆、工具与设备连接
-- **[灵境回响](https://rr.pnkx.top)** — 互动叙事产品
-- **[简序](https://ultra-cv.pnkx.top)** — 在线简历工具
+- **[灵境回响](https://rr.pnkx.top)** — 可追溯、可分叉、可回放的 AI 角色扮演空间
+- **[简序](https://ultra-cv.pnkx.top)** — AI 辅助在线简历：优化、模板排版与 PDF 导出
 - **[摸鱼小栈 moyu-arcade](https://moyu.pnkx.top)** — 中文开源网页小游戏大厅
 - **[趣学星球 kids-learn](https://kl.pnkx.top)** — 儿童游戏化学习平台
 - **[任务舱 task-hub](https://task.pnkx.top)** — 甘特图任务协作平台
