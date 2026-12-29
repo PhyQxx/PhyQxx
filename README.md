@@ -8,16 +8,16 @@
 
 ## 正在做的产品
 
-- **可乐绘本** — 3-6 岁儿童睡前绘本短视频（抖音「可乐绘本」），在线馆 [books.pnkx.top](https://books.pnkx.top)
+- **[可乐绘本](https://books.pnkx.top)** — 3-6 岁儿童睡前绘本短视频（抖音「可乐绘本」）
 - **[Aria · Companion Hub](https://github.com/PhyQxx/companion-hub)** — 可自托管的 AI 伙伴：文字/语音对话、长期记忆、工具与设备连接
-- **灵境回响** — 互动叙事产品，[rr.pnkx.top](https://rr.pnkx.top)
-- **简序** — 在线简历工具，[ultra-cv.pnkx.top](https://ultra-cv.pnkx.top)
-- **摸鱼小栈 moyu-arcade** — 中文开源网页小游戏大厅，[moyu.pnkx.top](https://moyu.pnkx.top)
-- **趣学星球 kids-learn** — 儿童游戏化学习平台，[kl.pnkx.top](https://kl.pnkx.top)
-- **任务舱 task-hub** — 甘特图任务协作平台，[task.pnkx.top](https://task.pnkx.top)
-- **标帆 SOP** — SOP 制定与管理平台，[sop.pnkx.top](https://sop.pnkx.top)
-- **無界 IM wujie-im** — 即时通讯系统，[im.pnkx.top](https://im.pnkx.top)
-- **PNKX 综合平台** — 自己的综合平台：博客管理、生活小工具、工具箱、新闻资讯与在线聊天室，[blog.pnkx.top](https://blog.pnkx.top)
+- **[灵境回响](https://rr.pnkx.top)** — 互动叙事产品
+- **[简序](https://ultra-cv.pnkx.top)** — 在线简历工具
+- **[摸鱼小栈 moyu-arcade](https://moyu.pnkx.top)** — 中文开源网页小游戏大厅
+- **[趣学星球 kids-learn](https://kl.pnkx.top)** — 儿童游戏化学习平台
+- **[任务舱 task-hub](https://task.pnkx.top)** — 甘特图任务协作平台
+- **[标帆 SOP](https://sop.pnkx.top)** — SOP 制定与管理平台
+- **[無界 IM wujie-im](https://im.pnkx.top)** — 即时通讯系统
+- **[PNKX 综合平台](https://blog.pnkx.top)** — 自己的综合平台：博客管理、生活小工具、工具箱、新闻资讯与在线聊天室
 
 ## 开源项目
 
