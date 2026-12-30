@@ -13,7 +13,7 @@
 - **[可乐绘本](https://books.pnkx.top)** — 面向 3–6 岁儿童与家长的双语绘本馆：精读、睡前听书与单词练习
 - **[Aria · Companion Hub](https://github.com/PhyQxx/companion-hub)** — 可自托管的 AI 伙伴：文字/语音对话、长期记忆、工具与设备连接
 - **[灵境回响](https://rr.pnkx.top)** — 可追溯、可分叉、可回放的 AI 角色扮演空间
-- **[简序](https://ultra-cv.pnkx.top)** — AI 辅助在线简历：优化、模板排版与 PDF 导出
+- **[简序](https://ultra-cv.pnkx.top)** — AI 辅助在线简历：优化、模板排版与 PDF 导
 - **[摸鱼小栈 moyu-arcade](https://moyu.pnkx.top)** — 中文开源网页小游戏大厅
 - **[趣学星球 kids-learn](https://kl.pnkx.top)** — 儿童游戏化学习平台
 - **[任务舱 task-hub](https://task.pnkx.top)** — 甘特图任务协作平台
@@ -43,6 +43,6 @@
 ## 在线产品
 
 - [可乐绘本馆](https://books.pnkx.top) · [灵境回响](https://rr.pnkx.top) · [简序](https://ultra-cv.pnkx.top) · [摸鱼小栈](https://moyu.pnkx.top) · [趣学星球](https://kl.pnkx.top)
-- [任务舱](https://task.pnkx.top) · [标帆 SOP](https://sop.pnkx.top) · [無界 IM](https://im.pnkx.top) · [AI 笔记](https://ainote.pnkx.top) · [AI 记账](https://bookkeeping.pnkx.top) · [EV Pet](https://pet.pnkx.top) · [Beauty Salon](https://beauty.pnkx.top) · [SheWell](https://sw.pnkx.top)
+- [任务舱](https://task.pnkx.top) · [标帆 SOP](https://sop.pnkx.top) · [無界 IM](https://im.pnkx.top) · [AI 笔记](https://ainote.pnkx.top) · [AI 记账](https://bookkeeping.pnkx.top) · [EV Pet](https://pet.pnkx.top) · [幻灯片视频](https://slide.pnkx.top) · [Beauty Salon](https://beauty.pnkx.top) · [SheWell](https://sw.pnkx.top)
 - [PNKX 综合平台](https://blog.pnkx.top)
 - 
