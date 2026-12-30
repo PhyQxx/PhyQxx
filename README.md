@@ -37,6 +37,7 @@
 | [ev-pet](https://github.com/PhyQxx/ev-pet) | EV Pet：AI 虚拟宠物，照顾、聊天与成长养成 |
 | [slide-video](https://github.com/PhyQxx/slide-video) | 幻灯片视频：图片转视频，转场 + 字幕 + 音乐 |
 | [beauty-salon](https://github.com/PhyQxx/beauty-salon) | Beauty Salon：美容院管理，预约 + 会员 + 库存排班 |
+| [always-here](https://github.com/PhyQxx/always-here) | Always Here：桌面陪伴，番茄钟 + 便签 + 习惯提醒 |
 
 ## 在线产品
 
