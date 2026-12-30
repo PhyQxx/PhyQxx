@@ -35,9 +35,10 @@
 | [ai-notes-tool](https://github.com/PhyQxx/ai-notes-tool) | AI 笔记：知识工作台，笔记 + 团队空间 + 知识图谱 + AI 助手 |
 | [ai-bookkeeping](https://github.com/PhyQxx/ai-bookkeeping) | AI 记账：一句话记账、预算跟踪与消费分析 |
 | [ev-pet](https://github.com/PhyQxx/ev-pet) | EV Pet：AI 虚拟宠物，照顾、聊天与成长养成 |
+| [slide-video](https://github.com/PhyQxx/slide-video) | 幻灯片视频：图片转视频，转场 + 字幕 + 音乐 |
 
 ## 在线产品
 
 - [可乐绘本馆](https://books.pnkx.top) · [灵境回响](https://rr.pnkx.top) · [简序](https://ultra-cv.pnkx.top) · [摸鱼小栈](https://moyu.pnkx.top) · [趣学星球](https://kl.pnkx.top)
-- [任务舱](https://task.pnkx.top) · [标帆 SOP](https://sop.pnkx.top) · [無界 IM](https://im.pnkx.top) · [AI 笔记](https://ainote.pnkx.top) · [AI 记账](https://bookkeeping.pnkx.top) · [EV Pet](https://pet.pnkx.top)
+- [任务舱](https://task.pnkx.top) · [标帆 SOP](https://sop.pnkx.top) · [無界 IM](https://im.pnkx.top) · [AI 笔记](https://ainote.pnkx.top) · [AI 记账](https://bookkeeping.pnkx.top) · [EV Pet](https://pet.pnkx.top) · [幻灯片视频](https://sw.pnkx.top)
 - [PNKX 综合平台](https://blog.pnkx.top)
