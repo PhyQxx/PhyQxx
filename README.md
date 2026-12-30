@@ -43,6 +43,6 @@
 ## 在线产品
 
 - [可乐绘本馆](https://books.pnkx.top) · [灵境回响](https://rr.pnkx.top) · [简序](https://ultra-cv.pnkx.top) · [摸鱼小栈](https://moyu.pnkx.top) · [趣学星球](https://kl.pnkx.top)
-- [任务舱](https://task.pnkx.top) · [标帆 SOP](https://sop.pnkx.top) · [無界 IM](https://im.pnkx.top) · [AI 笔记](https://ainote.pnkx.top) · [AI 记账](https://bookkeeping.pnkx.top) · [EV Pet](https://pet.pnkx.top) · [幻灯片视频](https://sw.pnkx.top)
+- [任务舱](https://task.pnkx.top) · [标帆 SOP](https://sop.pnkx.top) · [無界 IM](https://im.pnkx.top) · [AI 笔记](https://ainote.pnkx.top) · [AI 记账](https://bookkeeping.pnkx.top) · [EV Pet](https://pet.pnkx.top) · [Beauty Salon](https://beauty.pnkx.top) · [SheWell](https://sw.pnkx.top)
 - [PNKX 综合平台](https://blog.pnkx.top)
 - 
